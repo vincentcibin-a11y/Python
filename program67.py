@@ -1,6 +1,11 @@
-a=input("Enter number with space separated")
-b=a.split()
-for i in range(int(b[0]),int(b[len(b)-1])):
-    for j in b:
-        if i!=j:
-            print(j,end=" ")
+a=input("Enter numbers")
+a=list(a)
+a.sort()
+i=int(a[0])
+while(i<=int(a[-1])):
+    if i not in a:
+        print(i)
+    i+=1
+
+    
+        
